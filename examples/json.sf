@@ -1,0 +1,19 @@
+%name JsonSubset
+%start Value
+
+Value      -> Object
+            | Array
+            | string
+            | number
+            | "true"
+            | "false"
+            | "null"
+
+Object     -> "{" Members "}"
+Members    -> Pair MorePairs | ε
+MorePairs  -> "," Pair MorePairs | ε
+Pair       -> string ":" Value
+
+Array      -> "[" Elements "]"
+Elements   -> Value MoreValues | ε
+MoreValues -> "," Value MoreValues | ε

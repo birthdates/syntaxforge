@@ -1,0 +1,7 @@
+%name DanglingElse
+%start Stmt
+
+# Classic ambiguous if-then-else grammar
+Stmt -> "if" cond "then" Stmt
+      | "if" cond "then" Stmt "else" Stmt
+      | other

@@ -1,0 +1,54 @@
+{
+  "name": "syntaxforge",
+  "version": "1.0.0",
+  "description": "Interactive Context-Free Grammar & Parser Workbench — LL(1), LR(0), SLR(1), and Earley parser analyzer, SVG diagrammer, conflict counterexample engine, code generator, and live web studio.",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "Liam",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "syntaxforge": "./dist/src/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "test:only": "node --test dist/tests/*.test.js",
+    "studio": "npm run build && node dist/src/cli/index.js serve",
+    "previews": "npm run build && node scripts/generate-previews.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "keywords": [
+    "parser",
+    "grammar",
+    "compiler",
+    "ll1",
+    "lr0",
+    "slr1",
+    "earley",
+    "ebnf",
+    "bnf",
+    "railroad-diagram",
+    "automaton",
+    "developer-tools"
+  ]
+}

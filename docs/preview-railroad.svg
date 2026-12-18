@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 802" width="560" height="802" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+<defs>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0d1117"/>
+    <stop offset="100%" stop-color="#111827"/>
+  </linearGradient>
+</defs>
+<rect width="100%" height="100%" rx="12" fill="url(#bgGrad)" stroke="#30363d"/>
+<text x="32" y="26" fill="#e6edf3" font-size="14" font-weight="700">ArithmeticExprLL1 — Railroad Diagrams</text>
+<text x="528" y="26" fill="#8b949e" font-size="11" text-anchor="end">SyntaxForge</text>
+<rect x="32" y="48" width="496" height="82" rx="10" fill="#161b22" stroke="#262c36"/>
+<text x="48" y="70" fill="#79c0ff" font-size="13" font-weight="700">Expr</text>
+<circle cx="54" cy="98" r="4" fill="#3fb950"/>
+<line x1="58" y1="98" x2="66" y2="98" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="98" x2="502" y2="98" stroke="#484f58" stroke-width="2"/>
+<circle cx="506" cy="98" r="4" fill="#f78166"/>
+<line x1="66" y1="98" x2="494" y2="98" stroke="#484f58" stroke-width="2"/>
+<rect x="211.36" y="84" width="45.76" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="234.24" y="102" fill="#c9e2ff" font-size="12" text-anchor="middle">Term</text>
+<rect x="273.12" y="84" width="75.52" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="310.88" y="102" fill="#c9e2ff" font-size="12" text-anchor="middle">ExprTail</text>
+<rect x="32" y="154" width="496" height="158" rx="10" fill="#161b22" stroke="#262c36"/>
+<text x="48" y="176" fill="#79c0ff" font-size="13" font-weight="700">ExprTail</text>
+<line x1="66" y1="204" x2="66" y2="280" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="204" x2="494" y2="280" stroke="#484f58" stroke-width="2"/>
+<circle cx="54" cy="204" r="4" fill="#3fb950"/>
+<line x1="58" y1="204" x2="66" y2="204" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="204" x2="502" y2="204" stroke="#484f58" stroke-width="2"/>
+<circle cx="506" cy="204" r="4" fill="#f78166"/>
+<line x1="66" y1="204" x2="494" y2="204" stroke="#484f58" stroke-width="2"/>
+<rect x="191.36" y="190" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="203.36" y="208" fill="#aff5b4" font-size="12" text-anchor="middle">+</text>
+<rect x="231.36" y="190" width="45.76" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="254.24" y="208" fill="#c9e2ff" font-size="12" text-anchor="middle">Term</text>
+<rect x="293.12" y="190" width="75.52" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="330.88" y="208" fill="#c9e2ff" font-size="12" text-anchor="middle">ExprTail</text>
+<line x1="66" y1="242" x2="494" y2="242" stroke="#484f58" stroke-width="2"/>
+<rect x="191.36" y="228" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="203.36" y="246" fill="#aff5b4" font-size="12" text-anchor="middle">-</text>
+<rect x="231.36" y="228" width="45.76" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="254.24" y="246" fill="#c9e2ff" font-size="12" text-anchor="middle">Term</text>
+<rect x="293.12" y="228" width="75.52" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="330.88" y="246" fill="#c9e2ff" font-size="12" text-anchor="middle">ExprTail</text>
+<line x1="66" y1="280" x2="494" y2="280" stroke="#484f58" stroke-width="2"/>
+<rect x="256" y="268" width="48" height="24" rx="12" fill="#21262d" stroke="#6e7681" stroke-dasharray="3,2"/>
+<text x="280" y="284" fill="#8b949e" font-size="11" text-anchor="middle">ε</text>
+<rect x="32" y="336" width="496" height="82" rx="10" fill="#161b22" stroke="#262c36"/>
+<text x="48" y="358" fill="#79c0ff" font-size="13" font-weight="700">Term</text>
+<circle cx="54" cy="386" r="4" fill="#3fb950"/>
+<line x1="58" y1="386" x2="66" y2="386" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="386" x2="502" y2="386" stroke="#484f58" stroke-width="2"/>
+<circle cx="506" cy="386" r="4" fill="#f78166"/>
+<line x1="66" y1="386" x2="494" y2="386" stroke="#484f58" stroke-width="2"/>
+<rect x="203.92000000000002" y="372" width="60.64" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="234.24" y="390" fill="#c9e2ff" font-size="12" text-anchor="middle">Factor</text>
+<rect x="280.56" y="372" width="75.52" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="318.32" y="390" fill="#c9e2ff" font-size="12" text-anchor="middle">TermTail</text>
+<rect x="32" y="442" width="496" height="158" rx="10" fill="#161b22" stroke="#262c36"/>
+<text x="48" y="464" fill="#79c0ff" font-size="13" font-weight="700">TermTail</text>
+<line x1="66" y1="492" x2="66" y2="568" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="492" x2="494" y2="568" stroke="#484f58" stroke-width="2"/>
+<circle cx="54" cy="492" r="4" fill="#3fb950"/>
+<line x1="58" y1="492" x2="66" y2="492" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="492" x2="502" y2="492" stroke="#484f58" stroke-width="2"/>
+<circle cx="506" cy="492" r="4" fill="#f78166"/>
+<line x1="66" y1="492" x2="494" y2="492" stroke="#484f58" stroke-width="2"/>
+<rect x="183.92000000000002" y="478" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="195.92000000000002" y="496" fill="#aff5b4" font-size="12" text-anchor="middle">*</text>
+<rect x="223.92000000000002" y="478" width="60.64" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="254.24" y="496" fill="#c9e2ff" font-size="12" text-anchor="middle">Factor</text>
+<rect x="300.56" y="478" width="75.52" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="338.32" y="496" fill="#c9e2ff" font-size="12" text-anchor="middle">TermTail</text>
+<line x1="66" y1="530" x2="494" y2="530" stroke="#484f58" stroke-width="2"/>
+<rect x="183.92000000000002" y="516" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="195.92000000000002" y="534" fill="#aff5b4" font-size="12" text-anchor="middle">/</text>
+<rect x="223.92000000000002" y="516" width="60.64" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="254.24" y="534" fill="#c9e2ff" font-size="12" text-anchor="middle">Factor</text>
+<rect x="300.56" y="516" width="75.52" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="338.32" y="534" fill="#c9e2ff" font-size="12" text-anchor="middle">TermTail</text>
+<line x1="66" y1="568" x2="494" y2="568" stroke="#484f58" stroke-width="2"/>
+<rect x="256" y="556" width="48" height="24" rx="12" fill="#21262d" stroke="#6e7681" stroke-dasharray="3,2"/>
+<text x="280" y="572" fill="#8b949e" font-size="11" text-anchor="middle">ε</text>
+<rect x="32" y="624" width="496" height="158" rx="10" fill="#161b22" stroke="#262c36"/>
+<text x="48" y="646" fill="#79c0ff" font-size="13" font-weight="700">Factor</text>
+<line x1="66" y1="674" x2="66" y2="750" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="674" x2="494" y2="750" stroke="#484f58" stroke-width="2"/>
+<circle cx="54" cy="674" r="4" fill="#3fb950"/>
+<line x1="58" y1="674" x2="66" y2="674" stroke="#484f58" stroke-width="2"/>
+<line x1="494" y1="674" x2="502" y2="674" stroke="#484f58" stroke-width="2"/>
+<circle cx="506" cy="674" r="4" fill="#f78166"/>
+<line x1="66" y1="674" x2="494" y2="674" stroke="#484f58" stroke-width="2"/>
+<rect x="217.12" y="660" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="229.12" y="678" fill="#aff5b4" font-size="12" text-anchor="middle">(</text>
+<rect x="257.12" y="660" width="45.76" height="28" rx="4" fill="#1f324a" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="280" y="678" fill="#c9e2ff" font-size="12" text-anchor="middle">Expr</text>
+<rect x="318.88" y="660" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="330.88" y="678" fill="#aff5b4" font-size="12" text-anchor="middle">)</text>
+<line x1="66" y1="712" x2="494" y2="712" stroke="#484f58" stroke-width="2"/>
+<rect x="264.56" y="698" width="30.88" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="280" y="716" fill="#aff5b4" font-size="12" text-anchor="middle">id</text>
+<line x1="66" y1="750" x2="494" y2="750" stroke="#484f58" stroke-width="2"/>
+<rect x="260.84" y="736" width="38.32" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.5"/>
+<text x="280" y="754" fill="#aff5b4" font-size="12" text-anchor="middle">num</text>
+</svg>

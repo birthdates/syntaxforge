@@ -1,0 +1,16 @@
+%name SqlSelect
+%start Query
+
+Query      -> "SELECT" SelectList "FROM" ident WhereOpt OrderOpt
+SelectList -> "*" | ColList
+ColList    -> ident ColTail
+ColTail    -> "," ident ColTail | ε
+
+WhereOpt   -> "WHERE" Cond | ε
+Cond       -> ident Op Literal CondTail
+CondTail   -> "AND" Cond | "OR" Cond | ε
+Op         -> "=" | "!=" | "<" | ">"
+Literal    -> num | string | ident
+
+OrderOpt   -> "ORDER" "BY" ident DirOpt | ε
+DirOpt     -> "ASC" | "DESC" | ε

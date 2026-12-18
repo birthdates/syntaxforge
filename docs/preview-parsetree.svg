@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1234 722" width="1234" height="722" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+<rect width="100%" height="100%" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="28" fill="#e6edf3" font-size="13" font-weight="700">ArithmeticExprLL1 — Concrete Syntax Tree</text>
+<path d="M 379.5 80 C 379.5 100, 87 100, 87 120" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 87 148 C 87 168, 48 168, 48 188" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 48 216 C 48 236, 48 236, 48 256" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 87 148 C 87 168, 126 168, 126 188" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 126 216 C 126 236, 126 236, 126 256" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 379.5 80 C 379.5 100, 672 100, 672 120" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 672 148 C 672 168, 204 168, 204 188" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 672 148 C 672 168, 496.5 168, 496.5 188" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 496.5 216 C 496.5 236, 282 236, 282 256" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 282 284 C 282 304, 282 304, 282 324" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 496.5 216 C 496.5 236, 711 236, 711 256" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 711 284 C 711 304, 360 304, 360 324" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 711 284 C 711 304, 711 304, 711 324" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 711 352 C 711 372, 438 372, 438 392" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 711 352 C 711 372, 672 372, 672 392" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 672 420 C 672 440, 555 440, 555 460" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 555 488 C 555 508, 516 508, 516 528" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 516 556 C 516 576, 516 576, 516 596" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 555 488 C 555 508, 594 508, 594 528" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 594 556 C 594 576, 594 576, 594 596" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 672 420 C 672 440, 789 440, 789 460" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 789 488 C 789 508, 672 508, 672 528" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 789 488 C 789 508, 789 508, 789 528" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 789 556 C 789 576, 750 576, 750 596" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 750 624 C 750 644, 750 644, 750 664" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 789 556 C 789 576, 828 576, 828 596" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 828 624 C 828 644, 828 644, 828 664" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 789 488 C 789 508, 906 508, 906 528" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 906 556 C 906 576, 906 576, 906 596" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 711 352 C 711 372, 984 372, 984 392" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 711 284 C 711 304, 1062 304, 1062 324" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 1062 352 C 1062 372, 1062 372, 1062 392" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 672 148 C 672 168, 1140 168, 1140 188" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M 1140 216 C 1140 236, 1140 236, 1140 256" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<rect x="357.86" y="52" width="43.28" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="379.5" y="70" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Expr</text>
+<rect x="65.36" y="120" width="43.28" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="87" y="138" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Term</text>
+<rect x="19.54" y="188" width="56.92" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="48" y="206" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Factor</text>
+<rect x="33.18" y="256" width="29.64" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="48" y="274" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">id</text>
+<rect x="90.72" y="188" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="126" y="206" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">TermTail</text>
+<rect x="114" y="256" width="24" height="28" rx="14" fill="#21262d" stroke="#6e7681" stroke-width="1.4"/>
+<text x="126" y="274" fill="#8b949e" font-size="11" font-weight="500" text-anchor="middle">ε</text>
+<rect x="636.72" y="120" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="672" y="138" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">ExprTail</text>
+<rect x="192" y="188" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="204" y="206" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">+</text>
+<rect x="474.86" y="188" width="43.28" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="496.5" y="206" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Term</text>
+<rect x="253.54" y="256" width="56.92" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="282" y="274" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Factor</text>
+<rect x="263.77" y="324" width="36.46" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="282" y="342" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">num</text>
+<rect x="675.72" y="256" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="711" y="274" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">TermTail</text>
+<rect x="348" y="324" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="360" y="342" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">*</text>
+<rect x="682.54" y="324" width="56.92" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="711" y="342" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Factor</text>
+<rect x="426" y="392" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="438" y="410" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">(</text>
+<rect x="650.36" y="392" width="43.28" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="672" y="410" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Expr</text>
+<rect x="533.36" y="460" width="43.28" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="555" y="478" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Term</text>
+<rect x="487.54" y="528" width="56.92" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="516" y="546" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Factor</text>
+<rect x="501.18" y="596" width="29.64" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="516" y="614" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">id</text>
+<rect x="558.72" y="528" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="594" y="546" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">TermTail</text>
+<rect x="582" y="596" width="24" height="28" rx="14" fill="#21262d" stroke="#6e7681" stroke-width="1.4"/>
+<text x="594" y="614" fill="#8b949e" font-size="11" font-weight="500" text-anchor="middle">ε</text>
+<rect x="753.72" y="460" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="789" y="478" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">ExprTail</text>
+<rect x="660" y="528" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="672" y="546" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">-</text>
+<rect x="767.36" y="528" width="43.28" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="789" y="546" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Term</text>
+<rect x="721.54" y="596" width="56.92" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="750" y="614" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">Factor</text>
+<rect x="731.77" y="664" width="36.46" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="750" y="682" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">num</text>
+<rect x="792.72" y="596" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="828" y="614" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">TermTail</text>
+<rect x="816" y="664" width="24" height="28" rx="14" fill="#21262d" stroke="#6e7681" stroke-width="1.4"/>
+<text x="828" y="682" fill="#8b949e" font-size="11" font-weight="500" text-anchor="middle">ε</text>
+<rect x="870.72" y="528" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="906" y="546" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">ExprTail</text>
+<rect x="894" y="596" width="24" height="28" rx="14" fill="#21262d" stroke="#6e7681" stroke-width="1.4"/>
+<text x="906" y="614" fill="#8b949e" font-size="11" font-weight="500" text-anchor="middle">ε</text>
+<rect x="972" y="392" width="24" height="28" rx="14" fill="#1f3628" stroke="#3fb950" stroke-width="1.4"/>
+<text x="984" y="410" fill="#aff5b4" font-size="11" font-weight="500" text-anchor="middle">)</text>
+<rect x="1026.72" y="324" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="1062" y="342" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">TermTail</text>
+<rect x="1050" y="392" width="24" height="28" rx="14" fill="#21262d" stroke="#6e7681" stroke-width="1.4"/>
+<text x="1062" y="410" fill="#8b949e" font-size="11" font-weight="500" text-anchor="middle">ε</text>
+<rect x="1104.72" y="188" width="70.56" height="28" rx="6" fill="#1f324a" stroke="#58a6ff" stroke-width="1.4"/>
+<text x="1140" y="206" fill="#c9e2ff" font-size="11" font-weight="700" text-anchor="middle">ExprTail</text>
+<rect x="1128" y="256" width="24" height="28" rx="14" fill="#21262d" stroke="#6e7681" stroke-width="1.4"/>
+<text x="1140" y="274" fill="#8b949e" font-size="11" font-weight="500" text-anchor="middle">ε</text>
+</svg>

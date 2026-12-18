@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1812 398" width="1812" height="398" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+    <polygon points="0 0, 8 3, 0 6" fill="#58a6ff"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="36" y="30" fill="#e6edf3" font-size="14" font-weight="700">DanglingElse — LR(0) Automaton (9 states)</text>
+<text x="1776" y="30" fill="#8b949e" font-size="11" text-anchor="end">Red border = SLR(1) conflict</text>
+<path d="M 276 115 C 281 115, 281 100, 286 100" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="269" y="98.5" width="24" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="281" y="110.5" fill="#79c0ff" font-size="10" text-anchor="middle">if</text>
+<path d="M 276 115 C 281 115, 281 192.5, 286 192.5" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="261" y="144.75" width="40" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="281" y="156.75" fill="#79c0ff" font-size="10" text-anchor="middle">other</text>
+<path d="M 276 115 C 281 115, 281 277.5, 286 277.5" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="265" y="187.25" width="32" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="281" y="199.25" fill="#79c0ff" font-size="10" text-anchor="middle">Stmt</text>
+<path d="M 526 100 C 531 100, 531 100, 536 100" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="515" y="91" width="32" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="531" y="103" fill="#79c0ff" font-size="10" text-anchor="middle">cond</text>
+<path d="M 776 100 C 781 100, 781 122.5, 786 122.5" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="765" y="102.25" width="32" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="781" y="114.25" fill="#79c0ff" font-size="10" text-anchor="middle">then</text>
+<path d="M 906 64 Q 656 40 406 64" fill="none" stroke="#8b949e" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<text x="656" y="46" fill="#f2cc60" font-size="10" text-anchor="middle">if</text>
+<path d="M 906 64 Q 656 40 361 164" fill="none" stroke="#8b949e" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<text x="656" y="46" fill="#f2cc60" font-size="10" text-anchor="middle">other</text>
+<path d="M 1026 122.5 C 1031 122.5, 1031 100, 1036 100" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="1015" y="102.25" width="32" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="1031" y="114.25" fill="#79c0ff" font-size="10" text-anchor="middle">Stmt</text>
+<path d="M 1276 100 C 1281 100, 1281 115, 1286 115" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="1265" y="98.5" width="32" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="1281" y="110.5" fill="#79c0ff" font-size="10" text-anchor="middle">else</text>
+<path d="M 1406 64 Q 906 40 406 64" fill="none" stroke="#8b949e" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<text x="906" y="46" fill="#f2cc60" font-size="10" text-anchor="middle">if</text>
+<path d="M 1406 64 Q 906 40 361 164" fill="none" stroke="#8b949e" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<text x="906" y="46" fill="#f2cc60" font-size="10" text-anchor="middle">other</text>
+<path d="M 1526 115 C 1531 115, 1531 92.5, 1536 92.5" fill="none" stroke="#58a6ff" stroke-width="1.4" opacity="0.8" marker-end="url(#arrow)"/>
+<rect x="1515" y="94.75" width="32" height="16" rx="4" fill="#0d1117" stroke="#30363d"/>
+<text x="1531" y="106.75" fill="#79c0ff" font-size="10" text-anchor="middle">Stmt</text>
+<g class="lr-state" data-state-id="0">
+<rect x="36" y="64" width="240" height="102" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.4"/>
+<path d="M 36 72 Q 36 64 44 64 H 268 Q 276 64 276 72 V 88 H 36 Z" fill="#132c1d"/>
+<text x="46" y="80" fill="#e6edf3" font-size="11" font-weight="700">State I0</text>
+<text x="46" y="106" fill="#c9d1d9" font-size="10">Stmt' -&gt; • Stmt</text>
+<text x="46" y="121" fill="#c9d1d9" font-size="10">Stmt -&gt; • if cond then Stmt</text>
+<text x="46" y="136" fill="#c9d1d9" font-size="10">Stmt -&gt; • if cond then Stmt e…</text>
+<text x="46" y="151" fill="#c9d1d9" font-size="10">Stmt -&gt; • other</text>
+</g>
+<g class="lr-state" data-state-id="1">
+<rect x="286" y="64" width="240" height="72" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+<path d="M 286 72 Q 286 64 294 64 H 518 Q 526 64 526 72 V 88 H 286 Z" fill="#1f242c"/>
+<text x="296" y="80" fill="#e6edf3" font-size="11" font-weight="700">State I1</text>
+<text x="296" y="106" fill="#c9d1d9" font-size="10">Stmt -&gt; if • cond then Stmt</text>
+<text x="296" y="121" fill="#c9d1d9" font-size="10">Stmt -&gt; if • cond then Stmt e…</text>
+</g>
+<g class="lr-state" data-state-id="2">
+<rect x="286" y="164" width="150" height="57" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+<path d="M 286 172 Q 286 164 294 164 H 428 Q 436 164 436 172 V 188 H 286 Z" fill="#1f242c"/>
+<text x="296" y="180" fill="#e6edf3" font-size="11" font-weight="700">State I2</text>
+<text x="296" y="206" fill="#c9d1d9" font-size="10">Stmt -&gt; other •</text>
+</g>
+<g class="lr-state" data-state-id="3">
+<rect x="286" y="249" width="150" height="57" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+<path d="M 286 257 Q 286 249 294 249 H 428 Q 436 249 436 257 V 273 H 286 Z" fill="#1f242c"/>
+<text x="296" y="265" fill="#e6edf3" font-size="11" font-weight="700">State I3</text>
+<text x="296" y="291" fill="#c9d1d9" font-size="10">Stmt' -&gt; Stmt •</text>
+</g>
+<g class="lr-state" data-state-id="4">
+<rect x="536" y="64" width="240" height="72" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+<path d="M 536 72 Q 536 64 544 64 H 768 Q 776 64 776 72 V 88 H 536 Z" fill="#1f242c"/>
+<text x="546" y="80" fill="#e6edf3" font-size="11" font-weight="700">State I4</text>
+<text x="546" y="106" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond • then Stmt</text>
+<text x="546" y="121" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond • then Stmt e…</text>
+</g>
+<g class="lr-state" data-state-id="5">
+<rect x="786" y="64" width="240" height="117" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+<path d="M 786 72 Q 786 64 794 64 H 1018 Q 1026 64 1026 72 V 88 H 786 Z" fill="#1f242c"/>
+<text x="796" y="80" fill="#e6edf3" font-size="11" font-weight="700">State I5</text>
+<text x="796" y="106" fill="#c9d1d9" font-size="10">Stmt -&gt; • if cond then Stmt</text>
+<text x="796" y="121" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond then • Stmt</text>
+<text x="796" y="136" fill="#c9d1d9" font-size="10">Stmt -&gt; • if cond then Stmt e…</text>
+<text x="796" y="151" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond then • Stmt e…</text>
+<text x="796" y="166" fill="#c9d1d9" font-size="10">Stmt -&gt; • other</text>
+</g>
+<g class="lr-state" data-state-id="6">
+<rect x="1036" y="64" width="240" height="72" rx="8" fill="#161b22" stroke="#f85149" stroke-width="2"/>
+<path d="M 1036 72 Q 1036 64 1044 64 H 1268 Q 1276 64 1276 72 V 88 H 1036 Z" fill="#3b181a"/>
+<text x="1046" y="80" fill="#ffa198" font-size="11" font-weight="700">State I6 ⚠</text>
+<text x="1046" y="106" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond then Stmt •</text>
+<text x="1046" y="121" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond then Stmt • e…</text>
+</g>
+<g class="lr-state" data-state-id="7">
+<rect x="1286" y="64" width="240" height="102" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+<path d="M 1286 72 Q 1286 64 1294 64 H 1518 Q 1526 64 1526 72 V 88 H 1286 Z" fill="#1f242c"/>
+<text x="1296" y="80" fill="#e6edf3" font-size="11" font-weight="700">State I7</text>
+<text x="1296" y="106" fill="#c9d1d9" font-size="10">Stmt -&gt; • if cond then Stmt</text>
+<text x="1296" y="121" fill="#c9d1d9" font-size="10">Stmt -&gt; • if cond then Stmt e…</text>
+<text x="1296" y="136" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond then Stmt els…</text>
+<text x="1296" y="151" fill="#c9d1d9" font-size="10">Stmt -&gt; • other</text>
+</g>
+<g class="lr-state" data-state-id="8">
+<rect x="1536" y="64" width="240" height="57" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+<path d="M 1536 72 Q 1536 64 1544 64 H 1768 Q 1776 64 1776 72 V 88 H 1536 Z" fill="#1f242c"/>
+<text x="1546" y="80" fill="#e6edf3" font-size="11" font-weight="700">State I8</text>
+<text x="1546" y="106" fill="#c9d1d9" font-size="10">Stmt -&gt; if cond then Stmt els…</text>
+</g>
+</svg>

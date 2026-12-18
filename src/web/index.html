@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SyntaxForge — Grammar &amp; Parser Workbench</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">SF</span>
+        <div>
+          <h1>SyntaxForge</h1>
+          <p class="subtitle">Context-Free Grammar &amp; Parser Workbench</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <select id="presetSelect" aria-label="Grammar preset"></select>
+        <button id="btnElimLR" class="btn secondary" title="Eliminate left recursion">Eliminate LR</button>
+        <button id="btnLeftFactor" class="btn secondary" title="Factor common prefixes">Left Factor</button>
+        <button id="btnExportTS" class="btn secondary" title="Export standalone TypeScript LL(1) parser">Export TS</button>
+        <button id="btnAnalyze" class="btn primary">Analyze Grammar</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="pane editor-pane">
+        <div class="pane-header">
+          <span>Grammar (BNF / EBNF)</span>
+          <div id="statusBadges" class="badges"></div>
+        </div>
+        <textarea id="grammarInput" spellcheck="false"></textarea>
+        <div id="diagnosticsBar" class="diagnostics"></div>
+
+        <div class="parse-box">
+          <div class="parse-controls">
+            <label for="tokenInput">Input Tokens</label>
+            <select id="engineSelect" aria-label="Parser engine">
+              <option value="earley">Earley (All CFGs + Ambiguity)</option>
+              <option value="slr1">SLR(1) (Shift-Reduce)</option>
+              <option value="ll1">LL(1) (Predictive)</option>
+            </select>
+            <button id="btnParse" class="btn primary small">Parse</button>
+          </div>
+          <input id="tokenInput" type="text" placeholder='e.g. id + num * ( id - num )' />
+        </div>
+      </section>
+
+      <section class="pane output-pane">
+        <nav class="tabs" role="tablist">
+          <button class="tab active" data-tab="sets">FIRST / FOLLOW</button>
+          <button class="tab" data-tab="ll1">LL(1) Table</button>
+          <button class="tab" data-tab="slr">SLR(1) Table</button>
+          <button class="tab" data-tab="automaton">LR(0) Automaton</button>
+          <button class="tab" data-tab="railroad">Railroad</button>
+          <button class="tab" data-tab="trace">Parse Trace &amp; Tree</button>
+        </nav>
+
+        <div class="tab-content active" id="tab-sets"></div>
+        <div class="tab-content" id="tab-ll1"></div>
+        <div class="tab-content" id="tab-slr"></div>
+        <div class="tab-content" id="tab-automaton"></div>
+        <div class="tab-content" id="tab-railroad"></div>
+        <div class="tab-content" id="tab-trace"></div>
+      </section>
+    </main>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2 id="modalTitle">Export</h2>
+          <button id="modalClose" class="btn secondary small">Close</button>
+        </div>
+        <pre id="modalCode"></pre>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
